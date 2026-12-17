@@ -1,6 +1,5 @@
 # video-translate
-视频翻译 视频配音工具https://video-translate.xpuzi.com
-https://video-translate.xpuzi.com/
+视频翻译 视频配音工具
 
 不止翻译，是一整套
 视频本地化工作台
